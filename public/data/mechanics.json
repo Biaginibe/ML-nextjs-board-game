@@ -1,0 +1,662 @@
+[
+  {
+    "id": 2073,
+    "name": "Acting"
+  },
+  {
+    "id": 2838,
+    "name": "Action Drafting"
+  },
+  {
+    "id": 2001,
+    "name": "Action Points"
+  },
+  {
+    "id": 2689,
+    "name": "Action Queue"
+  },
+  {
+    "id": 2839,
+    "name": "Action Retrieval"
+  },
+  {
+    "id": 2834,
+    "name": "Action Timer"
+  },
+  {
+    "id": 2840,
+    "name": "Action/Event"
+  },
+  {
+    "id": 2847,
+    "name": "Advantage Token"
+  },
+  {
+    "id": 2916,
+    "name": "Alliances"
+  },
+  {
+    "id": 2080,
+    "name": "Area Majority / Influence"
+  },
+  {
+    "id": 2046,
+    "name": "Area Movement"
+  },
+  {
+    "id": 2021,
+    "name": "Area-Impulse"
+  },
+  {
+    "id": 2924,
+    "name": "Auction: Dutch"
+  },
+  {
+    "id": 2932,
+    "name": "Auction: Dutch Priority"
+  },
+  {
+    "id": 2927,
+    "name": "Auction: Multiple Lot"
+  },
+  {
+    "id": 2923,
+    "name": "Auction: Once Around"
+  },
+  {
+    "id": 2920,
+    "name": "Auction: Sealed Bid"
+  },
+  {
+    "id": 2919,
+    "name": "Auction: Turn Order Until Pass"
+  },
+  {
+    "id": 2012,
+    "name": "Auction/Bidding"
+  },
+  {
+    "id": 2903,
+    "name": "Automatic Resource Growth"
+  },
+  {
+    "id": 2014,
+    "name": "Betting and Bluffing"
+  },
+  {
+    "id": 2957,
+    "name": "Bias"
+  },
+  {
+    "id": 2999,
+    "name": "Bingo"
+  },
+  {
+    "id": 2913,
+    "name": "Bribery"
+  },
+  {
+    "id": 2018,
+    "name": "Campaign / Battle Card Driven"
+  },
+  {
+    "id": 2857,
+    "name": "Card Play Conflict Resolution"
+  },
+  {
+    "id": 2887,
+    "name": "Catch the Leader"
+  },
+  {
+    "id": 2956,
+    "name": "Chaining"
+  },
+  {
+    "id": 2057,
+    "name": "Chit-Pull System"
+  },
+  {
+    "id": 2984,
+    "name": "Closed Drafting"
+  },
+  {
+    "id": 2841,
+    "name": "Command Cards"
+  },
+  {
+    "id": 2013,
+    "name": "Commodity Speculation"
+  },
+  {
+    "id": 2893,
+    "name": "Communication Limits"
+  },
+  {
+    "id": 2883,
+    "name": "Connections"
+  },
+  {
+    "id": 2912,
+    "name": "Contracts"
+  },
+  {
+    "id": 2023,
+    "name": "Cooperative Game"
+  },
+  {
+    "id": 2854,
+    "name": "Critical Hits and Failures"
+  },
+  {
+    "id": 2990,
+    "name": "Cube Tower"
+  },
+  {
+    "id": 3004,
+    "name": "Deck Construction"
+  },
+  {
+    "id": 2664,
+    "name": "Deck, Bag, and Pool Building"
+  },
+  {
+    "id": 3002,
+    "name": "Deduction"
+  },
+  {
+    "id": 2901,
+    "name": "Delayed Purchase"
+  },
+  {
+    "id": 2072,
+    "name": "Dice Rolling"
+  },
+  {
+    "id": 2856,
+    "name": "Die Icon Resolution"
+  },
+  {
+    "id": 2882,
+    "name": "Elapsed Real Time Ending"
+  },
+  {
+    "id": 2043,
+    "name": "Enclosure"
+  },
+  {
+    "id": 2875,
+    "name": "End Game Bonuses"
+  },
+  {
+    "id": 2850,
+    "name": "Events"
+  },
+  {
+    "id": 2885,
+    "name": "Finale Ending"
+  },
+  {
+    "id": 2860,
+    "name": "Flicking"
+  },
+  {
+    "id": 2843,
+    "name": "Follow"
+  },
+  {
+    "id": 2864,
+    "name": "Force Commitment"
+  },
+  {
+    "id": 2978,
+    "name": "Grid Coverage"
+  },
+  {
+    "id": 2676,
+    "name": "Grid Movement"
+  },
+  {
+    "id": 2040,
+    "name": "Hand Management"
+  },
+  {
+    "id": 2026,
+    "name": "Hexagon Grid"
+  },
+  {
+    "id": 2967,
+    "name": "Hidden Movement"
+  },
+  {
+    "id": 2891,
+    "name": "Hidden Roles"
+  },
+  {
+    "id": 2987,
+    "name": "Hidden Victory Points"
+  },
+  {
+    "id": 2889,
+    "name": "Highest-Lowest Scoring"
+  },
+  {
+    "id": 3000,
+    "name": "Hot Potato"
+  },
+  {
+    "id": 2906,
+    "name": "I Cut, You Choose"
+  },
+  {
+    "id": 2952,
+    "name": "Impulse Movement"
+  },
+  {
+    "id": 2902,
+    "name": "Income"
+  },
+  {
+    "id": 2914,
+    "name": "Increase Value of Unchosen Resources"
+  },
+  {
+    "id": 2837,
+    "name": "Interrupts"
+  },
+  {
+    "id": 2910,
+    "name": "Investment"
+  },
+  {
+    "id": 2871,
+    "name": "Kill Steal"
+  },
+  {
+    "id": 2886,
+    "name": "King of the Hill"
+  },
+  {
+    "id": 2980,
+    "name": "Ladder Climbing"
+  },
+  {
+    "id": 3001,
+    "name": "Layering"
+  },
+  {
+    "id": 2824,
+    "name": "Legacy Game"
+  },
+  {
+    "id": 2039,
+    "name": "Line Drawing"
+  },
+  {
+    "id": 2975,
+    "name": "Line of Sight"
+  },
+  {
+    "id": 2904,
+    "name": "Loans"
+  },
+  {
+    "id": 2955,
+    "name": "Mancala"
+  },
+  {
+    "id": 2959,
+    "name": "Map Addition"
+  },
+  {
+    "id": 2961,
+    "name": "Map Deformation"
+  },
+  {
+    "id": 2960,
+    "name": "Map Reduction"
+  },
+  {
+    "id": 2900,
+    "name": "Market"
+  },
+  {
+    "id": 3007,
+    "name": "Matching"
+  },
+  {
+    "id": 2949,
+    "name": "Measurement Movement"
+  },
+  {
+    "id": 2981,
+    "name": "Melding and Splaying"
+  },
+  {
+    "id": 2047,
+    "name": "Memory"
+  },
+  {
+    "id": 2863,
+    "name": "Minimap Resolution"
+  },
+  {
+    "id": 2011,
+    "name": "Modular Board"
+  },
+  {
+    "id": 2962,
+    "name": "Move Through Deck"
+  },
+  {
+    "id": 2947,
+    "name": "Movement Points"
+  },
+  {
+    "id": 2963,
+    "name": "Movement Template"
+  },
+  {
+    "id": 2958,
+    "name": "Moving Multiple Units"
+  },
+  {
+    "id": 3099,
+    "name": "Multi-Use Cards"
+  },
+  {
+    "id": 2965,
+    "name": "Multiple Maps"
+  },
+  {
+    "id": 2851,
+    "name": "Narrative Choice / Paragraph"
+  },
+  {
+    "id": 2915,
+    "name": "Negotiation"
+  },
+  {
+    "id": 2081,
+    "name": "Network and Route Building"
+  },
+  {
+    "id": 2846,
+    "name": "Once-Per-Game Abilities"
+  },
+  {
+    "id": 2041,
+    "name": "Open Drafting"
+  },
+  {
+    "id": 2844,
+    "name": "Order Counters"
+  },
+  {
+    "id": 2911,
+    "name": "Ownership"
+  },
+  {
+    "id": 2055,
+    "name": "Paper-and-Pencil"
+  },
+  {
+    "id": 2835,
+    "name": "Passed Action Token"
+  },
+  {
+    "id": 2048,
+    "name": "Pattern Building"
+  },
+  {
+    "id": 2060,
+    "name": "Pattern Recognition"
+  },
+  {
+    "id": 2007,
+    "name": "Pick-up and Deliver"
+  },
+  {
+    "id": 2685,
+    "name": "Player Elimination"
+  },
+  {
+    "id": 2078,
+    "name": "Point to Point Movement"
+  },
+  {
+    "id": 3006,
+    "name": "Predictive Bid"
+  },
+  {
+    "id": 2858,
+    "name": "Prisoner's Dilemma"
+  },
+  {
+    "id": 2953,
+    "name": "Programmed Movement"
+  },
+  {
+    "id": 2661,
+    "name": "Push Your Luck"
+  },
+  {
+    "id": 2876,
+    "name": "Race"
+  },
+  {
+    "id": 2909,
+    "name": "Random Production"
+  },
+  {
+    "id": 2855,
+    "name": "Ratio / Combat Results Table"
+  },
+  {
+    "id": 2870,
+    "name": "Re-rolling and Locking"
+  },
+  {
+    "id": 2831,
+    "name": "Real-Time"
+  },
+  {
+    "id": 2954,
+    "name": "Relative Movement"
+  },
+  {
+    "id": 2948,
+    "name": "Resource to Move"
+  },
+  {
+    "id": 2003,
+    "name": "Rock-Paper-Scissors"
+  },
+  {
+    "id": 2028,
+    "name": "Role Playing"
+  },
+  {
+    "id": 2892,
+    "name": "Roles with Asymmetric Information"
+  },
+  {
+    "id": 2035,
+    "name": "Roll / Spin and Move"
+  },
+  {
+    "id": 2813,
+    "name": "Rondel"
+  },
+  {
+    "id": 2822,
+    "name": "Scenario / Mission / Campaign Game"
+  },
+  {
+    "id": 2823,
+    "name": "Score-and-Reset Game"
+  },
+  {
+    "id": 2016,
+    "name": "Secret Unit Deployment"
+  },
+  {
+    "id": 2926,
+    "name": "Selection Order Bid"
+  },
+  {
+    "id": 2820,
+    "name": "Semi-Cooperative Game"
+  },
+  {
+    "id": 2004,
+    "name": "Set Collection"
+  },
+  {
+    "id": 2070,
+    "name": "Simulation"
+  },
+  {
+    "id": 2020,
+    "name": "Simultaneous Action Selection"
+  },
+  {
+    "id": 3005,
+    "name": "Slide/Push"
+  },
+  {
+    "id": 2819,
+    "name": "Solo / Solitaire Game"
+  },
+  {
+    "id": 2940,
+    "name": "Square Grid"
+  },
+  {
+    "id": 2853,
+    "name": "Stat Check Resolution"
+  },
+  {
+    "id": 2005,
+    "name": "Stock Holding"
+  },
+  {
+    "id": 2027,
+    "name": "Storytelling"
+  },
+  {
+    "id": 2884,
+    "name": "Sudden Death Ending"
+  },
+  {
+    "id": 3100,
+    "name": "Tags"
+  },
+  {
+    "id": 2686,
+    "name": "Take That"
+  },
+  {
+    "id": 2019,
+    "name": "Team-Based Game"
+  },
+  {
+    "id": 2849,
+    "name": "Tech Trees / Tech Tracks"
+  },
+  {
+    "id": 2944,
+    "name": "Three Dimensional Movement"
+  },
+  {
+    "id": 2002,
+    "name": "Tile Placement"
+  },
+  {
+    "id": 2939,
+    "name": "Track Movement"
+  },
+  {
+    "id": 2008,
+    "name": "Trading"
+  },
+  {
+    "id": 2814,
+    "name": "Traitor Game"
+  },
+  {
+    "id": 2009,
+    "name": "Trick-taking"
+  },
+  {
+    "id": 2888,
+    "name": "Tug of War"
+  },
+  {
+    "id": 2827,
+    "name": "Turn Order: Auction"
+  },
+  {
+    "id": 2829,
+    "name": "Turn Order: Claim Action"
+  },
+  {
+    "id": 2830,
+    "name": "Turn Order: Pass Order"
+  },
+  {
+    "id": 2828,
+    "name": "Turn Order: Progressive"
+  },
+  {
+    "id": 2985,
+    "name": "Turn Order: Random"
+  },
+  {
+    "id": 2833,
+    "name": "Turn Order: Role Order"
+  },
+  {
+    "id": 2826,
+    "name": "Turn Order: Stat-Based"
+  },
+  {
+    "id": 2663,
+    "name": "Turn Order: Time Track"
+  },
+  {
+    "id": 2079,
+    "name": "Variable Phase Order"
+  },
+  {
+    "id": 2015,
+    "name": "Variable Player Powers"
+  },
+  {
+    "id": 2897,
+    "name": "Variable Set-up"
+  },
+  {
+    "id": 2874,
+    "name": "Victory Points as a Resource"
+  },
+  {
+    "id": 2017,
+    "name": "Voting"
+  },
+  {
+    "id": 2082,
+    "name": "Worker Placement"
+  },
+  {
+    "id": 2935,
+    "name": "Worker Placement with Dice Workers"
+  },
+  {
+    "id": 2933,
+    "name": "Worker Placement, Different Worker Types"
+  },
+  {
+    "id": 2974,
+    "name": "Zone of Control"
+  }
+]
